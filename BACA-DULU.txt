@@ -1,0 +1,21 @@
+DERMAGA - versi HTML statis (demo, semua data simulasi)
+
+PENTING: jangan buka index.html dengan klik dua kali. Halaman memakai alamat
+seperti /_next/... sehingga harus dibuka lewat server web (lokal atau online).
+
+Cara 1 - online, paling mudah untuk dibagikan
+  Seret folder ini ke https://app.netlify.com/drop  (atau deploy ke Vercel /
+  GitHub Pages). Anda akan dapat link yang bisa dibuka di HP mana pun.
+
+Cara 2 - di laptop (perlu Python)
+  Buka terminal di folder ini, lalu jalankan:
+    python -m http.server 4173
+  Buka http://localhost:4173 di browser.
+
+Cara 3 - di laptop (perlu Node.js)
+    npx serve .
+  Lalu buka alamat yang ditampilkan.
+
+Halaman awal: /welcome/  ->  tombol "Open Dermaga" masuk ke aplikasi.
+Data demo (tim, simpanan, proyek) tersimpan di browser masing-masing.
+Tombol "Reset demo" ada di strip kuning paling atas.
